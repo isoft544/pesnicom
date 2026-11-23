@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><title>About Pesnicom | Pesnicom</title><meta name="description" content="Learn about Pesnicom and our mission to make online retail more accessible.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#142D54">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Pesnicom favicon -->
+
+<link rel="icon" type="image/png" sizes="492x192" href="images/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#142D54;--blue:#3478E5;--ink:#15243B;--muted:#64748b;--line:#e5eaf1;--paper:#f6f8fb}
+  *{box-sizing:border-box}
+  body{font-family:"Canva Sans","DM Sans",sans-serif;color:var(--ink);margin:0}
+  .wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+  .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--blue)}
+  .display{font-size:clamp(42px,6vw,76px);line-height:1.02;letter-spacing:-.055em;font-weight:800}
+  .section-title{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.04em;font-weight:800}
+  .muted{color:var(--muted)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:14px 22px;font-weight:700;text-decoration:none;transition:.2s}
+  .btn-primary{background:var(--blue);color:white}.btn-primary:hover{background:#2465cc;transform:translateY(-1px)}
+  .btn-light{background:white;color:var(--navy);border:1px solid var(--line)}
+  .navlink{color:#34445c;text-decoration:none;font-size:14px;font-weight:600}.navlink:hover{color:var(--blue)}
+  .card{background:white;border:1px solid var(--line);border-radius:24px;padding:28px}
+  .pill{display:inline-flex;padding:7px 12px;border-radius:999px;background:#eaf1ff;color:#245eb8;font-size:12px;font-weight:800}
+  .footer-link{color:#c7d2e2;text-decoration:none;font-size:14px}.footer-link:hover{color:white}
+  input,textarea,select{width:100%;border:1px solid #dce3ed;border-radius:12px;padding:13px 14px;font:inherit;background:white}
+  label{display:block;font-size:13px;font-weight:700;margin-bottom:8px}
+  @media(max-width:760px){.desktop-nav{display:none}.wrap{width:min(100% - 32px,1160px)}}
+</style>
+</head>
+<body>
+<header class="border-b border-slate-100 bg-white">
+  <div class="wrap h-[82px] flex items-center justify-between gap-6">
+    <a href="index.html" class="flex items-center shrink-0" aria-label="Pesnicom home">
+      <img src="images/logo.png" alt="Pesnicom" class="w-[155px] h-[58px] object-contain">
+    </a>
+    <nav class="desktop-nav flex items-center gap-7">
+      <a class="navlink" href="features.html">Features</a><a class="navlink" href="how-it-works.html">How it works</a>
+      <a class="navlink" href="who-its-for.html">Who it's for</a><a class="navlink" href="about.html">About</a>
+      <a class="navlink" href="contact.html">Contact</a><a class="navlink" href="careers.html">Careers</a>
+    </nav>
+    <a href="/signup" class="btn btn-primary text-sm">Get started</a>
+  </div>
+</header>
+
+<main>
+<section class="bg-[#f6f8fb] py-20 md:py-28"><div class="wrap grid lg:grid-cols-[1.1fr_.9fr] gap-12 items-center">
+ <div><p class="eyebrow mb-5">About Pesnicom</p><h1 class="display max-w-3xl">Every retailer deserves a place online.</h1>
+ <p class="text-lg leading-8 muted mt-7 max-w-xl">Pesnicom is building the infrastructure that helps retailers launch and manage their own branded online stores—without having to build the technology themselves.</p>
+ <div class="mt-9 flex flex-wrap gap-3"><a class="btn btn-primary" href="/signup">Bring your store online</a><a class="btn btn-light" href="how-it-works.html">See how it works</a></div></div>
+ <div class="rounded-[32px] bg-[#142D54] p-8 md:p-10 min-h-[350px] flex flex-col justify-between text-white overflow-hidden relative">
+  <div class="relative z-10"><span class="pill !bg-white/15 !text-white">Our point of view</span><p class="text-3xl md:text-4xl font-extrabold leading-tight tracking-tight mt-8">Great retail businesses shouldn't need a technology team to sell online.</p></div>
+  <div class="relative z-10 text-blue-100 text-sm">A simpler foundation for independent retail.</div>
+  <div class="absolute -right-16 -bottom-24 w-72 h-72 rounded-full border-[34px] border-white/10"></div><div class="absolute right-12 bottom-10 w-28 h-28 rounded-full bg-[#3478E5]/70 blur-2xl"></div>
+ </div>
+</div></section>
+<section class="wrap py-20"><div class="max-w-3xl"><p class="eyebrow mb-4">Why we're building</p><h2 class="section-title">Retail is changing. The tools should keep up.</h2><p class="muted leading-8 mt-6">Customers increasingly expect to discover products, browse catalogues and place orders online. Yet many retailers face the cost and complexity of creating a digital store and connecting the tools needed to run it. Pesnicom brings those essential capabilities together in one place.</p></div>
+ <div class="grid md:grid-cols-3 gap-5 mt-12">
+  <article class="card"><p class="text-3xl font-extrabold text-[#3478E5]">01</p><h3 class="font-bold text-xl mt-5">Make it accessible</h3><p class="muted leading-7 mt-3">Give retailers a practical way to establish an online presence without starting from scratch.</p></article>
+  <article class="card"><p class="text-3xl font-extrabold text-[#3478E5]">02</p><h3 class="font-bold text-xl mt-5">Keep retailers in control</h3><p class="muted leading-7 mt-3">Each business operates its own branded storefront and owns its products, prices and customer relationships.</p></article>
+  <article class="card"><p class="text-3xl font-extrabold text-[#3478E5]">03</p><h3 class="font-bold text-xl mt-5">Connect the essentials</h3><p class="muted leading-7 mt-3">Bring product management, online orders and checkout into a connected retail workflow.</p></article>
+ </div>
+</section>
+<section class="wrap"><div class="rounded-[28px] bg-[#edf3ff] p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8"><div><p class="eyebrow mb-3">The next step</p><h2 class="section-title max-w-2xl">Build your store on a better foundation.</h2></div><a class="btn btn-primary shrink-0" href="/signup">Get started</a></div></section>
+</main>
+
+<footer class="bg-[#0D203D] text-white mt-24">
+ <div class="wrap py-14">
+  <div class="grid md:grid-cols-4 gap-10">
+   <div class="md:col-span-1">  <a href="index.html">
+          <img src="images/logo.png" alt="Pesnicom" class="h-10 w-auto object-contain" />
+        </a>
+    <p class="text-sm leading-7 text-slate-300 mt-4 max-w-xs">The infrastructure that helps retailers take their businesses online through their own branded stores.</p></div>
+   <div><p class="font-bold mb-4">Platform</p><div class="grid gap-3"><a class="footer-link" href="features.html">Features</a><a class="footer-link" href="how-it-works.html">How it works</a><a class="footer-link" href="who-its-for.html">Who it's for</a><a class="footer-link" href="pricing.html">Pricing</a></div></div>
+   <div><p class="font-bold mb-4">Company</p><div class="grid gap-3"><a class="footer-link" href="about.html">About Pesnicom</a><a class="footer-link" href="careers.html">Careers</a><a class="footer-link" href="contact.html">Contact</a></div></div>
+   <div><p class="font-bold mb-4">Get started</p><p class="footer-link leading-7">Ready to bring your store online?</p><a href="/signup" class="btn btn-primary mt-4 text-sm">Create your store</a></div>
+  </div>
+  <div class="border-t border-white/15 mt-12 pt-6 flex flex-col sm:flex-row justify-between gap-3 text-xs text-slate-400"><span>© <span id="year"></span> Pesnicom. All rights reserved.</span><span>Built for retailers. Designed for growth.</span></div>
+ </div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>

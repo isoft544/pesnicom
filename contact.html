@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><title>Contact | Pesnicom</title><meta name="description" content="Get in touch with the Pesnicom team.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#142D54">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Pesnicom favicon -->
+
+<link rel="icon" type="image/png" sizes="492x192" href="images/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#142D54;--blue:#3478E5;--ink:#15243B;--muted:#64748b;--line:#e5eaf1;--paper:#f6f8fb}
+  *{box-sizing:border-box}
+  body{font-family:"Canva Sans","DM Sans",sans-serif;color:var(--ink);margin:0}
+  .wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+  .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--blue)}
+  .display{font-size:clamp(42px,6vw,76px);line-height:1.02;letter-spacing:-.055em;font-weight:800}
+  .section-title{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.04em;font-weight:800}
+  .muted{color:var(--muted)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:14px 22px;font-weight:700;text-decoration:none;transition:.2s}
+  .btn-primary{background:var(--blue);color:white}.btn-primary:hover{background:#2465cc;transform:translateY(-1px)}
+  .btn-light{background:white;color:var(--navy);border:1px solid var(--line)}
+  .navlink{color:#34445c;text-decoration:none;font-size:14px;font-weight:600}.navlink:hover{color:var(--blue)}
+  .card{background:white;border:1px solid var(--line);border-radius:24px;padding:28px}
+  .pill{display:inline-flex;padding:7px 12px;border-radius:999px;background:#eaf1ff;color:#245eb8;font-size:12px;font-weight:800}
+  .footer-link{color:#c7d2e2;text-decoration:none;font-size:14px}.footer-link:hover{color:white}
+  input,textarea,select{width:100%;border:1px solid #dce3ed;border-radius:12px;padding:13px 14px;font:inherit;background:white}
+  label{display:block;font-size:13px;font-weight:700;margin-bottom:8px}
+  @media(max-width:760px){.desktop-nav{display:none}.wrap{width:min(100% - 32px,1160px)}}
+</style>
+</head>
+<body>
+<header class="border-b border-slate-100 bg-white">
+  <div class="wrap h-[82px] flex items-center justify-between gap-6">
+    <a href="index.html" class="flex items-center shrink-0" aria-label="Pesnicom home">
+      <img src="images/logo.png" alt="Pesnicom" class="w-[155px] h-[58px] object-contain">
+    </a>
+    <nav class="desktop-nav flex items-center gap-7">
+      <a class="navlink" href="features.html">Features</a><a class="navlink" href="how-it-works.html">How it works</a>
+      <a class="navlink" href="who-its-for.html">Who it's for</a><a class="navlink" href="about.html">About</a>
+      <a class="navlink" href="contact.html">Contact</a><a class="navlink" href="careers.html">Careers</a>
+    </nav>
+    <a href="/signup" class="btn btn-primary text-sm">Get started</a>
+  </div>
+</header>
+
+<main>
+<section class="bg-[#f6f8fb] py-20"><div class="wrap"><p class="eyebrow mb-5">Contact</p><h1 class="display max-w-3xl">Let's talk about your retail business.</h1><p class="muted text-lg leading-8 mt-6 max-w-2xl">Have a question about Pesnicom, need help getting started, or want to explore working with us? Send a message and tell us what you need.</p></div></section>
+<section class="wrap py-16 grid lg:grid-cols-[.8fr_1.2fr] gap-12">
+ <div><h2 class="text-2xl font-extrabold tracking-tight">How can we help?</h2><p class="muted leading-7 mt-4">Choose the topic that best describes your enquiry. Our team can direct your message to the right place.</p>
+  <div class="mt-8 space-y-5"><div><p class="font-bold">Retailer enquiries</p><p class="muted text-sm mt-1">Questions about setting up or managing your online store.</p></div><div><p class="font-bold">Partnerships</p><p class="muted text-sm mt-1">Interested in collaborating with Pesnicom?</p></div><div><p class="font-bold">General enquiries</p><p class="muted text-sm mt-1">Something else? Send us a note.</p></div></div>
+  <p class="text-xs text-slate-400 mt-10">Add your official support email, phone number and business address here before publishing.</p>
+ </div>
+ <form class="card" onsubmit="event.preventDefault();alert('Connect this form to your backend or form service before publishing.');">
+  <div class="grid sm:grid-cols-2 gap-5"><div><label for="name">Your name</label><input id="name" name="name" required placeholder="Full name"></div><div><label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div></div>
+  <div class="mt-5"><label for="topic">What is this about?</label><select id="topic" name="topic"><option>Retailer enquiry</option><option>Partnership</option><option>Support</option><option>General enquiry</option></select></div>
+  <div class="mt-5"><label for="message">Message</label><textarea id="message" name="message" rows="6" required placeholder="Tell us how we can help..."></textarea></div>
+  <button class="btn btn-primary mt-6" type="submit">Send message</button><p class="text-xs muted mt-4">This is a front-end form layout. Connect it to a secure submission endpoint before launch.</p>
+ </form>
+</section>
+</main>
+
+<footer class="bg-[#0D203D] text-white mt-24">
+ <div class="wrap py-14">
+  <div class="grid md:grid-cols-4 gap-10">
+   <div class="md:col-span-1">  <a href="index.html">
+          <img src="images/logo.png" alt="Pesnicom" class="h-10 w-auto object-contain" />
+        </a>
+    <p class="text-sm leading-7 text-slate-300 mt-4 max-w-xs">The infrastructure that helps retailers take their businesses online through their own branded stores.</p></div>
+   <div><p class="font-bold mb-4">Platform</p><div class="grid gap-3"><a class="footer-link" href="features.html">Features</a><a class="footer-link" href="how-it-works.html">How it works</a><a class="footer-link" href="who-its-for.html">Who it's for</a><a class="footer-link" href="pricing.html">Pricing</a></div></div>
+   <div><p class="font-bold mb-4">Company</p><div class="grid gap-3"><a class="footer-link" href="about.html">About Pesnicom</a><a class="footer-link" href="careers.html">Careers</a><a class="footer-link" href="contact.html">Contact</a></div></div>
+   <div><p class="font-bold mb-4">Get started</p><p class="footer-link leading-7">Ready to bring your store online?</p><a href="/signup" class="btn btn-primary mt-4 text-sm">Create your store</a></div>
+  </div>
+  <div class="border-t border-white/15 mt-12 pt-6 flex flex-col sm:flex-row justify-between gap-3 text-xs text-slate-400"><span>© <span id="year"></span> Pesnicom. All rights reserved.</span><span>Built for retailers. Designed for growth.</span></div>
+ </div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
