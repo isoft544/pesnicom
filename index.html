@@ -7,20 +7,26 @@
   <title>Pesnicom — Take your store beyond four walls</title>
   <meta name="description" content="Give your retail business its own online store with Pesnicom.">
 
-  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script src="https://cdn.tailwindcss.com/"></script>
+
 
   <!-- Canva Sans preferred; DM Sans is the web fallback -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
   <!-- Pesnicom favicon -->
 
+
 <link rel="icon" type="image/png" sizes="492x192" href="images/favicon.png">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 
   <style>
     * { box-sizing: border-box; }
 
+
     html { scroll-behavior: smooth; }
+
 
     body {
       margin: 0;
@@ -28,24 +34,29 @@
       -webkit-font-smoothing: antialiased;
     }
 
+
     .hero-title {
       font-size: clamp(3.3rem, 6.2vw, 6.2rem);
       line-height: .99;
       letter-spacing: -.075em;
     }
 
+
     .image-shell {
       border-radius: 46% 46% 28px 28px / 35% 35% 28px 28px;
       overflow: hidden;
     }
 
+
     .image-shell img {
       transition: transform 1.2s cubic-bezier(.2,.7,.2,1);
     }
 
+
     .image-shell:hover img {
       transform: scale(1.035);
     }
+
 
     .grain {
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E");
@@ -53,7 +64,9 @@
       pointer-events: none;
     }
 
+
     .menu-open { display: flex !important; }
+
 
     @media (max-width: 1023px) {
       .image-shell {
@@ -61,15 +74,18 @@
       }
     }
 
+
     @media (max-width: 640px) {
       .hero-title {
         font-size: clamp(3.2rem, 14vw, 5rem);
       }
 
+
       .image-shell {
         border-radius: 42% 42% 22px 22px / 24% 24% 22px 22px;
       }
     }
+
 
     /* Navigation dropdowns */
     .nav-dropdown > summary { list-style: none; }
@@ -96,18 +112,38 @@
     }
     .mobile-nav-group[open] > summary { color: #3478e5; }
     #platform-features { scroll-margin-top: 18px; }
+    /* Premium full-bleed hero treatment */
+    .hero-grid {
+      opacity: .12;
+      background-image:
+        linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px);
+      background-size: 80px 80px;
+      mask-image: linear-gradient(to right, black, transparent 85%);
+    }
+
+    @media (max-width: 640px) {
+      #platform { min-height: 700px; }
+      #platform > div:nth-of-type(5) { min-height: 700px; }
+      .hero-grid { background-size: 55px 55px; }
+    }
+
   </style>
 </head>
 
+
 <body class="overflow-x-hidden bg-[#fbfaf8] text-[#151b2b]">
+
 
   <!-- Navigation -->
   <header class="relative z-50 bg-[#fbfaf8]">
     <nav class="mx-auto flex h-[82px] max-w-[1480px] items-center justify-between px-6 sm:px-10 lg:px-16">
 
-      <a href="/" aria-label="Pesnicom home" class="flex shrink-0 items-center">
-        <img src="images/logo.png" alt="Pesnicom" class="h-[58px] w-[155px] object-contain">
+
+      <a href="index.html" aria-label="Pesnicom home" class="flex shrink-0 items-center">
+        <img src="images/logoo.png" alt="Pesnicom" class="h-[58px] w-[155px] object-contain">
       </a>
+
 
       <div class="hidden items-center gap-8 lg:flex">
         <!-- Platform dropdown -->
@@ -126,9 +162,11 @@
           </div>
         </details>
 
+
         <!-- Solutions scrolls to the More than just a storefront section -->
-        <a href="#platform-features" class="text-[13px] font-medium text-[#50586a] transition hover:text-[#3478e5]">Solutions</a>
+        <a href="index.html#platform-features" class="text-[13px] font-medium text-[#50586a] transition hover:text-[#3478e5]">Solutions</a>
         <a href="pricing.html" class="text-[13px] font-medium text-[#50586a] transition hover:text-[#3478e5]">Pricing</a>
+
 
         <!-- Support dropdown -->
         <details class="nav-dropdown relative">
@@ -144,6 +182,7 @@
             <a href="terms.html" class="nav-dropdown-link">Terms of service</a>
           </div>
         </details>
+
 
         <!-- Company dropdown -->
         <details class="nav-dropdown relative">
@@ -161,13 +200,15 @@
         </details>
       </div>
 
+
       <div class="hidden items-center gap-7 lg:flex">
-        <a href="/login" class="text-[13px] font-semibold text-[#252c3a] hover:text-[#3478e5]">Log in</a>
-        <a href="/signup" class="group inline-flex h-[46px] items-center gap-4 rounded-full bg-[#17213b] px-6 text-[12px] font-semibold text-white transition hover:bg-[#3478e5]">
+        <a href="login" class="text-[13px] font-semibold text-[#252c3a] hover:text-[#3478e5]">Log in</a>
+        <a href="signup" class="group inline-flex h-[46px] items-center gap-4 rounded-full bg-[#17213b] px-6 text-[12px] font-semibold text-white transition hover:bg-[#3478e5]">
           Get started
           <span class="transition group-hover:translate-x-1">↗</span>
         </a>
       </div>
+
 
       <button id="menuButton" type="button" aria-label="Open navigation" aria-expanded="false"
         class="flex h-11 w-11 items-center justify-center rounded-full border border-[#e6e6e8] lg:hidden">
@@ -176,6 +217,7 @@
         </svg>
       </button>
     </nav>
+
 
     <div id="mobileMenu" class="absolute left-0 right-0 top-full hidden flex-col border-t border-[#eae9e7] bg-[#fbfaf8] px-6 pb-7 pt-3 shadow-xl lg:hidden">
       <!-- Platform accordion -->
@@ -192,8 +234,10 @@
         </div>
       </details>
 
-      <a href="#platform-features" class="border-b border-[#ecebea] py-4 text-sm font-semibold text-[#303b52]">Solutions</a>
+
+      <a href="index.html#platform-features" class="border-b border-[#ecebea] py-4 text-sm font-semibold text-[#303b52]">Solutions</a>
       <a href="pricing.html" class="border-b border-[#ecebea] py-4 text-sm font-semibold text-[#303b52]">Pricing</a>
+
 
       <!-- Support accordion -->
       <details class="mobile-nav-group border-b border-[#ecebea]">
@@ -208,6 +252,7 @@
         </div>
       </details>
 
+
       <!-- Company accordion -->
       <details class="mobile-nav-group border-b border-[#ecebea]">
         <summary class="flex cursor-pointer list-none items-center justify-between py-4 text-sm font-semibold text-[#303b52]">
@@ -221,133 +266,82 @@
         </div>
       </details>
 
+
       <div class="mt-5 grid grid-cols-2 gap-3">
-        <a href="/login" class="flex h-12 items-center justify-center rounded-full border border-[#dedfe3] text-sm font-semibold">Log in</a>
-        <a href="/signup" class="flex h-12 items-center justify-center rounded-full bg-[#17213b] text-sm font-semibold text-white">Get started ↗</a>
+        <a href="login" class="flex h-12 items-center justify-center rounded-full border border-[#dedfe3] text-sm font-semibold">Log in</a>
+        <a href="signup" class="flex h-12 items-center justify-center rounded-full bg-[#17213b] text-sm font-semibold text-white">Get started ↗</a>
       </div>
     </div>
   </header>
 
 
+
+
   <!-- Hero -->
   <main>
-    <section id="platform" class="relative isolate overflow-hidden">
+    <section id="platform" class="relative isolate min-h-[680px] overflow-hidden bg-[#102443] lg:min-h-[760px]">
 
-      <!-- Background accents -->
-      <div class="pointer-events-none absolute -left-48 top-20 -z-10 h-[520px] w-[520px] rounded-full bg-[#edf1ff] blur-[110px]"></div>
-      <div class="grain absolute inset-0 -z-10"></div>
+      <!-- Full-bleed retail photograph using the existing Pesnicom hero asset -->
+      <div class="absolute inset-0 -z-20">
+        <img
+          src="images/retail-hero.jpg"
+          alt="Modern retail shopping environment"
+          class="h-full w-full object-cover object-center"
+        />
+      </div>
 
-      <div class="mx-auto grid min-h-[calc(100svh-82px)] max-w-[1480px] items-center gap-12 px-6 pb-16 pt-10 sm:px-10 sm:pb-20 lg:grid-cols-[.96fr_1.04fr] lg:gap-8 lg:px-16 lg:py-12">
+      <!-- Cinematic overlays keep the text clear and the brand authoritative -->
+      <div class="absolute inset-0 -z-10 bg-[#0c1d36]/65"></div>
+      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-[#0c1d36] via-[#0c1d36]/90 to-[#0c1d36]/35"></div>
+      <div class="absolute inset-0 -z-10 bg-gradient-to-t from-[#0c1d36]/65 via-transparent to-[#0c1d36]/15"></div>
+      <div class="hero-grid pointer-events-none absolute inset-0 -z-10"></div>
 
-        <!-- Editorial text -->
-        <div class="relative z-10 max-w-[650px] py-8 lg:py-12">
+      <div class="mx-auto flex min-h-[680px] max-w-[1480px] items-center px-6 py-24 sm:px-10 lg:min-h-[760px] lg:px-16">
+        <div class="max-w-[850px]">
 
+      
 
-          <h1 class="hero-title max-w-[690px] font-semibold text-[#17213b]">
-            Take your store
-            <span class="block">beyond</span>
-            <span class="relative inline-block text-[#426ce5]">
-              four walls.
-              <svg class="absolute -bottom-3 left-0 w-full" viewBox="0 0 340 13" fill="none" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M3 9C85 2 225 2 336 7" stroke="#9BAFFB" stroke-width="3" stroke-linecap="round"/>
-              </svg>
-            </span>
+          <h1 class="max-w-[850px] text-[clamp(3.2rem,7.4vw,6.8rem)] font-semibold leading-[.99] tracking-[-.075em] text-white">
+            The infrastructure
+            <span class="block text-[#8EB5FF]">behind modern</span>
+            retail.
           </h1>
 
-          <p class="mt-9 max-w-[470px] text-[15px] leading-[1.9] text-[#697386] sm:text-[17px]">
-            Your retail business deserves more than a physical address. Launch your own online store, showcase your products, receive orders and accept payments with Pesnicom.
+          <p class="mt-8 max-w-[570px] text-[15px] leading-[1.85] text-[#D5DEEC] sm:text-[17px]">
+            Launch your own branded online store. Manage products, orders and payments through one connected platform.
           </p>
 
-          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
-            <a href="/signup" class="group inline-flex h-[56px] items-center justify-center gap-5 rounded-full bg-[#17213b] px-8 text-[13px] font-semibold text-white transition hover:bg-[#426ce5]">
-              Bring your store online
-              <span class="text-lg transition group-hover:translate-x-1">→</span>
+          <div class="mt-10 flex flex-col gap-3 sm:flex-row">
+            <a href="signup" class="group inline-flex h-[58px] items-center justify-center gap-5 rounded-full bg-[#3478E5] px-8 text-[13px] font-semibold text-white transition duration-300 hover:bg-[#4C8AF0]">
+              Get started with Pesnicom
+              <span class="text-lg transition-transform group-hover:translate-x-1">↗</span>
             </a>
-
-            <a href="#platform-details" class="inline-flex h-[56px] items-center justify-center rounded-full border border-[#dfe2e9] bg-white/70 px-8 text-[13px] font-semibold text-[#303b52] transition hover:border-[#426ce5] hover:text-[#426ce5]">
-              Discover Pesnicom
+            <a href="index.html#platform-features" class="inline-flex h-[58px] items-center justify-center rounded-full border border-white/30 bg-white/5 px-8 text-[13px] font-semibold text-white backdrop-blur-sm transition hover:bg-white/10">
+              Explore the platform
             </a>
           </div>
 
-         
-        </div>
-
-
-        <!-- Retail image composition -->
-        <div class="relative mx-auto w-full max-w-[680px] lg:ml-auto">
-
-          <!-- Decorative rings -->
-          <div class="absolute -right-12 top-8 -z-10 h-44 w-44 rounded-full border border-[#dce3fa]"></div>
-          <div class="absolute -bottom-10 -left-12 -z-10 h-64 w-64 rounded-full border border-[#e4e8f4]"></div>
-
-          <!-- Main image -->
-          <div class="image-shell relative h-[430px] w-full bg-[#e8e5df] sm:h-[570px] lg:h-[650px]">
-            <img
-              src="images/retail-hero.jpg"
-              alt="A modern retail shopping experience"
-              class="h-full w-full object-cover object-center"
-            />
-
-            <div class="absolute inset-0 bg-gradient-to-t from-[#10182b]/25 via-transparent to-transparent"></div>
-
-            <!-- Image caption -->
-            <div class="absolute bottom-7 left-6 right-6 flex items-end justify-between sm:bottom-9 sm:left-9 sm:right-9">
-              <div class="max-w-[260px] text-white">
-                <p class="text-[10px] font-semibold uppercase tracking-[.18em] text-white/75">The next chapter of retail</p>
-                <p class="mt-2 text-[23px] font-semibold leading-tight tracking-[-.04em] sm:text-[29px]">
-                  Your business.<br>Without boundaries.
-                </p>
-              </div>
-              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/50 bg-white/15 text-white backdrop-blur-md">
-                <span class="text-xl">↗</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Floating brand card -->
-          <div class="absolute -left-3 top-[17%] flex items-center gap-3 rounded-2xl border border-white/80 bg-white/95 p-3.5 shadow-[0_18px_50px_rgba(24,36,65,.12)] backdrop-blur-md sm:-left-9 sm:p-4">
-            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-[#edf1ff] text-[#426ce5]">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
-                <path d="M4 8h16v12H4zM8 8V5a4 4 0 0 1 8 0v3"/>
-              </svg>
-            </div>
-            <div>
-              <p class="text-[11px] font-bold text-[#202a40]">Your own storefront</p>
-              <p class="mt-1 text-[10px] text-[#8490a3]">Made for your business</p>
-            </div>
-          </div>
-
-          <!-- Floating commerce card -->
-          <div class="absolute -right-2 top-[57%] hidden rounded-2xl border border-white/80 bg-white/95 p-4 shadow-[0_18px_50px_rgba(24,36,65,.12)] backdrop-blur-md sm:block sm:-right-7">
-            <div class="flex items-center gap-3">
-              <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-[#eef7f3] text-[#26946c]">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
-                  <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 2-1.6L22 8H6"/>
-                  <circle cx="10" cy="20" r="1"/>
-                  <circle cx="18" cy="20" r="1"/>
-                </svg>
-              </div>
-              <div>
-                <p class="text-[11px] font-bold text-[#202a40]">Ready for online orders</p>
-                <p class="mt-1 text-[10px] text-[#8490a3]">Products to checkout</p>
-              </div>
-            </div>
-          </div>
+       
 
         </div>
-
       </div>
     </section>
+
 
 <!-- SECTION 3: THE PROBLEM & OPPORTUNITY -->
 <section id="problem" class="relative overflow-hidden bg-[#f3f5f9]">
 
+
   <div class="mx-auto max-w-[1480px] px-6 py-24 sm:px-10 sm:py-32 lg:px-16">
+
 
     <!-- Section introduction -->
     <div class="grid gap-8 lg:grid-cols-[1fr_.65fr] lg:items-end">
 
+
       <div>
+
+
 
 
         <h2 class="max-w-[780px] text-[39px] font-semibold leading-[1.08] tracking-[-.065em] text-[#17213b] sm:text-[53px] lg:text-[64px]">
@@ -356,21 +350,28 @@
         </h2>
       </div>
 
+
       <div class="max-w-[390px] lg:mb-2 lg:ml-auto">
         <p class="text-[14px] leading-[1.9] text-[#697386] sm:text-[15px]">
           Retailers have products to sell and customers to serve. Establishing and managing an online business, however, can introduce another layer of complexity.
         </p>
       </div>
 
+
     </div>
+
+
 
 
     <!-- Three challenge panels -->
     <div class="mt-16 grid gap-5 lg:grid-cols-3">
 
 
+
+
       <!-- CARD 01: ONLINE PRESENCE -->
       <article class="group relative flex min-h-[430px] flex-col overflow-hidden rounded-[26px] border border-[#e5e8ef] bg-white p-7 transition duration-500 hover:-translate-y-1 hover:shadow-[0_25px_60px_rgba(23,33,59,.08)] sm:p-9">
+
 
         <div class="flex items-center justify-between">
           <span class="text-[11px] font-bold tracking-[.15em] text-[#8b94a4]">01 / VISIBILITY</span>
@@ -379,12 +380,16 @@
           </span>
         </div>
 
+
         <!-- Illustration -->
         <div class="relative my-10 flex h-[170px] items-center justify-center">
 
+
           <div class="absolute h-[145px] w-[145px] rounded-full bg-[#edf2ff]"></div>
 
+
           <div class="relative w-[190px] -rotate-3 rounded-xl border border-[#dfe4ed] bg-white p-3 shadow-[0_15px_40px_rgba(28,43,76,.10)] transition duration-500 group-hover:rotate-0">
+
 
             <div class="flex items-center gap-1.5 border-b border-[#eef0f4] pb-2">
               <span class="h-1.5 w-1.5 rounded-full bg-[#d4dbe7]"></span>
@@ -392,6 +397,7 @@
               <span class="h-1.5 w-1.5 rounded-full bg-[#d4dbe7]"></span>
               <div class="ml-auto h-2 w-14 rounded-full bg-[#f0f2f6]"></div>
             </div>
+
 
             <div class="flex gap-3 py-4">
               <div class="flex-1">
@@ -405,7 +411,9 @@
               </div>
             </div>
 
+
           </div>
+
 
           <div class="absolute bottom-1 right-5 flex h-10 w-10 items-center justify-center rounded-xl border border-white bg-[#426ce5] text-white shadow-lg">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
@@ -414,23 +422,30 @@
             </svg>
           </div>
 
+
         </div>
+
 
         <div class="mt-auto">
           <h3 class="text-[23px] font-semibold tracking-[-.045em] text-[#17213b]">
             Limited online presence
           </h3>
 
+
           <p class="mt-3 max-w-[330px] text-[13px] leading-[1.85] text-[#758094]">
             Retailers need a professional online destination of their own where customers can discover their business and browse their products.
           </p>
         </div>
 
+
       </article>
+
+
 
 
       <!-- CARD 02: FRAGMENTED OPERATIONS -->
       <article class="group relative flex min-h-[430px] flex-col overflow-hidden rounded-[26px] border border-[#e5e8ef] bg-[#e9eef8] p-7 transition duration-500 hover:-translate-y-1 hover:shadow-[0_25px_60px_rgba(23,33,59,.08)] sm:p-9">
+
 
         <div class="flex items-center justify-between">
           <span class="text-[11px] font-bold tracking-[.15em] text-[#7e8ba4]">02 / ORGANISATION</span>
@@ -439,10 +454,13 @@
           </span>
         </div>
 
+
         <!-- Illustration -->
         <div class="relative my-10 flex h-[170px] items-center justify-center">
 
+
           <div class="absolute h-[145px] w-[145px] rounded-full bg-white/70"></div>
+
 
           <!-- Floating product card -->
           <div class="absolute left-3 top-5 w-[125px] -rotate-6 rounded-xl border border-[#e4e8ef] bg-white p-3 shadow-[0_12px_28px_rgba(28,43,76,.08)] transition duration-500 group-hover:-rotate-3">
@@ -456,6 +474,7 @@
             <div class="mt-3 h-1.5 w-full rounded-full bg-[#edf0f5]"></div>
           </div>
 
+
           <!-- Floating order card -->
           <div class="absolute right-2 top-4 w-[125px] rotate-6 rounded-xl border border-[#e4e8ef] bg-white p-3 shadow-[0_12px_28px_rgba(28,43,76,.08)] transition duration-500 group-hover:rotate-3">
             <div class="flex items-center gap-2">
@@ -468,11 +487,13 @@
             <div class="mt-3 h-1.5 w-4/5 rounded-full bg-[#edf0f5]"></div>
           </div>
 
+
           <!-- Connection lines -->
           <svg class="absolute inset-0 h-full w-full" viewBox="0 0 300 170" fill="none" aria-hidden="true">
             <path d="M105 76 L148 102 L195 76" stroke="#8da7ed" stroke-width="1.5" stroke-dasharray="4 5"/>
             <circle cx="148" cy="102" r="5" fill="#426ce5"/>
           </svg>
+
 
           <div class="absolute bottom-0 left-1/2 flex h-12 w-12 -translate-x-1/2 items-center justify-center rounded-2xl bg-[#17213b] text-white shadow-xl">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
@@ -481,23 +502,30 @@
             </svg>
           </div>
 
+
         </div>
+
 
         <div class="mt-auto">
           <h3 class="text-[23px] font-semibold tracking-[-.045em] text-[#17213b]">
             Fragmented operations
           </h3>
 
+
           <p class="mt-3 max-w-[330px] text-[13px] leading-[1.85] text-[#69768e]">
             Product information, stock availability and online orders can become difficult to organise when managed across disconnected tools.
           </p>
         </div>
 
+
       </article>
+
+
 
 
       <!-- CARD 03: TECHNICAL BARRIERS -->
       <article class="group relative flex min-h-[430px] flex-col overflow-hidden rounded-[26px] bg-[#17213b] p-7 text-white transition duration-500 hover:-translate-y-1 hover:shadow-[0_25px_60px_rgba(23,33,59,.18)] sm:p-9">
+
 
         <div class="flex items-center justify-between">
           <span class="text-[11px] font-bold tracking-[.15em] text-[#aab7d2]">03 / ACCESSIBILITY</span>
@@ -506,13 +534,17 @@
           </span>
         </div>
 
+
         <!-- Illustration -->
         <div class="relative my-10 flex h-[170px] items-center justify-center">
+
 
           <div class="absolute h-[150px] w-[150px] rounded-full border border-white/10"></div>
           <div class="absolute h-[112px] w-[112px] rounded-full border border-white/10"></div>
 
+
           <div class="relative flex items-center gap-2">
+
 
             <div class="flex h-[88px] w-[72px] flex-col items-center justify-center rounded-xl border border-white/15 bg-white/10 shadow-xl backdrop-blur-sm transition duration-500 group-hover:-translate-y-2">
               <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#b6c6ff" stroke-width="1.5">
@@ -522,6 +554,7 @@
               <span class="mt-2 text-[8px] text-[#c1cce2]">Build</span>
             </div>
 
+
             <div class="flex h-[110px] w-[82px] flex-col items-center justify-center rounded-xl border border-[#7796ff]/40 bg-[#426ce5] shadow-[0_15px_35px_rgba(66,108,229,.25)]">
               <svg width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5">
                 <path d="M12 3 3 8l9 5 9-5-9-5Z"/>
@@ -529,6 +562,7 @@
               </svg>
               <span class="mt-2 text-[9px] font-semibold text-white">Technology</span>
             </div>
+
 
             <div class="flex h-[88px] w-[72px] flex-col items-center justify-center rounded-xl border border-white/15 bg-white/10 shadow-xl backdrop-blur-sm transition duration-500 group-hover:translate-y-2">
               <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#b6c6ff" stroke-width="1.5">
@@ -538,32 +572,42 @@
               <span class="mt-2 text-[8px] text-[#c1cce2]">Maintain</span>
             </div>
 
+
           </div>
         </div>
+
 
         <div class="mt-auto">
           <h3 class="text-[23px] font-semibold tracking-[-.045em] text-white">
             Technical barriers
           </h3>
 
+
           <p class="mt-3 max-w-[330px] text-[13px] leading-[1.85] text-[#b1bdd2]">
             Building and maintaining a professional website can require technical expertise, time and financial resources that retailers may not want to invest.
           </p>
         </div>
 
+
       </article>
+
 
     </div>
 
 
+
+
  
+
 
   </div>
 </section>
 
+
          
 <section id="platform-features" class="overflow-hidden bg-white py-20 md:py-24">
   <div class="mx-auto max-w-7xl px-6 lg:px-10">
+
 
     <!-- Heading -->
     <div class="mb-10 flex flex-col justify-between gap-6 md:mb-12 md:flex-row md:items-end">
@@ -575,6 +619,7 @@
           Everything your business needs to sell online.
         </h2>
       </div>
+
 
       <div class="flex items-center gap-3">
         <button id="featurePrev" aria-label="Previous features"
@@ -592,10 +637,12 @@
       </div>
     </div>
 
+
     <!-- Horizontal feature cards -->
     <div id="featureTrack"
       class="flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-5"
       style="scrollbar-width:none;">
+
 
       <!-- Card 1 -->
       <article class="w-[82%] min-w-[82%] snap-start sm:w-[48%] sm:min-w-[48%] lg:w-[32%] lg:min-w-[32%]">
@@ -620,6 +667,7 @@
         </div>
       </article>
 
+
       <!-- Card 2 -->
       <article class="w-[82%] min-w-[82%] snap-start sm:w-[48%] sm:min-w-[48%] lg:w-[32%] lg:min-w-[32%]">
         <div class="group overflow-hidden rounded-[26px] bg-[#F5F7FA]">
@@ -642,6 +690,7 @@
           </div>
         </div>
       </article>
+
 
       <!-- Card 3 -->
       <article class="w-[82%] min-w-[82%] snap-start sm:w-[48%] sm:min-w-[48%] lg:w-[32%] lg:min-w-[32%]">
@@ -666,6 +715,7 @@
         </div>
       </article>
 
+
     
 <!-- Card 4 -->
 <article class="w-[82%] min-w-[82%] snap-start sm:w-[48%] sm:min-w-[48%] lg:w-[32%] lg:min-w-[32%]">
@@ -678,19 +728,23 @@
         class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
       />
 
+
       <span class="absolute left-5 top-5 rounded-full bg-white/95 px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-[#142D54] shadow-sm">
         Coming soon
       </span>
     </div>
+
 
     <div class="p-6 md:p-7">
       <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
         04 · Delivery
       </span>
 
+
       <h3 class="mt-3 text-2xl font-semibold tracking-tight text-[#142D54]">
         From checkout to doorstep.
       </h3>
+
 
       <p class="mt-3 text-sm leading-6 text-slate-500">
         Delivery coordination and order tracking, with a dedicated Pesnicom delivery network on the way.
@@ -700,7 +754,10 @@
 </article>
 
 
+
+
     </div>
+
 
     <!-- Scroll indicator -->
     <div class="mt-5 flex items-center justify-between">
@@ -710,13 +767,16 @@
       </div>
     </div>
 
+
   </div>
 </section>
+
 
 <!-- FINAL CALL TO ACTION -->
 <section id="get-started" class="relative overflow-hidden bg-[#142D54] py-20 md:py-28">
   <div class="pointer-events-none absolute -right-32 -top-40 h-96 w-96 rounded-full bg-blue-500/20 blur-3xl"></div>
   <div class="pointer-events-none absolute -bottom-40 -left-32 h-96 w-96 rounded-full bg-blue-400/10 blur-3xl"></div>
+
 
   <div class="relative mx-auto max-w-7xl px-6 lg:px-10">
     <div class="mx-auto max-w-3xl text-center">
@@ -724,22 +784,26 @@
         Your next chapter starts here
       </span>
 
+
       <h2 class="text-4xl font-semibold leading-tight tracking-tight text-white md:text-6xl">
         Your store deserves to be online.
       </h2>
+
 
       <p class="mx-auto mt-6 max-w-xl text-base leading-8 text-blue-100/75 md:text-lg">
         Bring your retail business online with Pesnicom. Create your store, showcase your products and reach customers beyond your physical location.
       </p>
 
+
       <div class="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
-        <a href="/signup"
+        <a href="signup"
           class="inline-flex w-full items-center justify-center rounded-full bg-white px-8 py-4 text-sm font-semibold text-[#142D54] transition hover:bg-blue-50 sm:w-auto">
           Create your store
           <svg class="ml-2 h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
           </svg>
         </a>
+
 
         <a href="pricing.html"
           class="inline-flex w-full items-center justify-center rounded-full border border-white/30 px-8 py-4 text-sm font-semibold text-white transition hover:bg-white/10 sm:w-auto">
@@ -751,22 +815,28 @@
 </section>
 
 
+
+
 <!-- FOOTER -->
 <footer class="bg-[#0D203D] text-white">
   <div class="mx-auto max-w-7xl px-6 pb-8 pt-16 lg:px-10">
 
+
     <div class="grid gap-12 border-b border-white/10 pb-12 sm:grid-cols-2 lg:grid-cols-5">
+
 
       <!-- Brand -->
       <div class="sm:col-span-2 lg:col-span-2">
-        <a href="/" class="inline-flex items-center">
+        <a href="index.html" class="inline-flex items-center">
           <img src="images/logo.png" alt="Pesnicom" class="h-12 w-auto object-contain" />
         </a>
+
 
         <p class="mt-5 max-w-sm text-sm leading-7 text-blue-100/60">
           The infrastructure behind your online retail business. Your brand, your store, your customers.
         </p>
       </div>
+
 
       <!-- Platform -->
       <div>
@@ -779,6 +849,7 @@
         </ul>
       </div>
 
+
       <!-- Company -->
       <div>
         <h3 class="mb-5 text-sm font-semibold text-white">Company</h3>
@@ -788,6 +859,7 @@
           <li><a href="careers.html" class="transition hover:text-white">Careers</a></li>
         </ul>
       </div>
+
 
       <!-- Support -->
       <div>
@@ -800,23 +872,28 @@
       </div>
     </div>
 
+
     <div class="flex flex-col gap-4 pt-7 text-xs text-blue-100/40 sm:flex-row sm:items-center sm:justify-between">
       <p>© <span id="pesnicomYear"></span> Pesnicom. All rights reserved.</p>
       <p>Built for retailers. Designed for growth.</p>
     </div>
 
+
   </div>
 </footer>
+
 
 <script>
   document.getElementById('pesnicomYear').textContent = new Date().getFullYear();
 </script>
+
 
 <style>
   #featureTrack::-webkit-scrollbar {
     display: none;
   }
 </style>
+
 
 <script>
   (() => {
@@ -825,7 +902,9 @@
     const next = document.getElementById('featureNext');
     const progress = document.getElementById('featureProgress');
 
+
     if (!track || !prev || !next || !progress) return;
+
 
     const updateProgress = () => {
       const maxScroll = track.scrollWidth - track.clientWidth;
@@ -835,13 +914,16 @@
       progress.style.width = percentage + '%';
     };
 
+
     next.addEventListener('click', () => {
       track.scrollBy({ left: track.clientWidth * 0.8, behavior: 'smooth' });
     });
 
+
     prev.addEventListener('click', () => {
       track.scrollBy({ left: -track.clientWidth * 0.8, behavior: 'smooth' });
     });
+
 
     track.addEventListener('scroll', updateProgress);
     window.addEventListener('resize', updateProgress);
@@ -852,10 +934,13 @@
   </main>
 
 
+
+
   <script>
     const menuButton = document.getElementById("menuButton");
     const mobileMenu = document.getElementById("mobileMenu");
     const menuIcon = document.getElementById("menuIcon");
+
 
     function closeMenu() {
       mobileMenu.classList.remove("menu-open");
@@ -864,19 +949,23 @@
       menuIcon.innerHTML = '<path d="M4 7h16M4 12h16M4 17h16"/>';
     }
 
+
     menuButton.addEventListener("click", () => {
       const open = mobileMenu.classList.toggle("menu-open");
       menuButton.setAttribute("aria-expanded", String(open));
       menuButton.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+
 
       menuIcon.innerHTML = open
         ? '<path d="m6 6 12 12M18 6 6 18"/>'
         : '<path d="M4 7h16M4 12h16M4 17h16"/>';
     });
 
+
     mobileMenu.querySelectorAll("a").forEach(link => {
       link.addEventListener("click", closeMenu);
     });
+
 
     window.addEventListener("resize", () => {
       if (window.innerWidth >= 1024) closeMenu();
@@ -884,10 +973,13 @@
   </script>
 
 
+
+
   <script>
     // Keep the desktop navigation tidy and keyboard-friendly.
     (() => {
       const dropdowns = [...document.querySelectorAll(".nav-dropdown")];
+
 
       dropdowns.forEach((dropdown) => {
         dropdown.addEventListener("toggle", () => {
@@ -899,17 +991,20 @@
         });
       });
 
+
       document.addEventListener("click", (event) => {
         if (!event.target.closest(".nav-dropdown")) {
           dropdowns.forEach((dropdown) => dropdown.removeAttribute("open"));
         }
       });
 
+
       document.addEventListener("keydown", (event) => {
         if (event.key === "Escape") {
           dropdowns.forEach((dropdown) => dropdown.removeAttribute("open"));
         }
       });
+
 
       // On mobile, keep accordion groups independent.
       const mobileGroups = [...document.querySelectorAll(".mobile-nav-group")];
